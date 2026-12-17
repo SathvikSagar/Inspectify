@@ -6,7 +6,7 @@ An AI-powered full-stack web application designed to detect, classify, report, a
 
 ##  Introduction
 
-INSPECTIFy is built to assist municipalities and road maintenance teams in identifying and prioritizing road repairs efficiently. It leverages modern web technologies and cutting-edge AI models like **YOLO** and **Vision Transformers (ViT)** to automate the road inspection process.
+SafeStreet is built to assist municipalities and road maintenance teams in identifying and prioritizing road repairs efficiently. It leverages modern web technologies and cutting-edge AI models like **YOLO** and **Vision Transformers (ViT)** to automate the road inspection process.
 
 ---
 
