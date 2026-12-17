@@ -1,4 +1,4 @@
-#  INSPECTIFy - Road Damage Detection & Management Platform
+#  SafeStreet - Road Damage Detection & Management Platform
 
 An AI-powered full-stack web application designed to detect, classify, report, and manage road infrastructure damage using state-of-the-art Computer Vision and Geospatial Mapping technologies.
 
